@@ -1,55 +1,59 @@
-# Game
-Just a garage Game But next time i would use Unity not GDevelop
-Cuz am noob at coding :/
+# Greetings!
 
-# Updates
+Greetings visitor! Are you tired of searching any game to play? this game will make you not bored but interested!
 
-I dont know...
+# Will it be updated?
+
+Yes! am even developing it Right Now!
 
 # Game Engine(s) Used
 
-GDevelop (In any update i will use Unity (3D) :)
+Unreal Engine 5 (But 1 year ago i used GDevelop)
 
 # Publisher(s), Developer(s)
 
-z3n88s (me) Developer And Publisher
+StickDude (z3n88s me) Developer And Publisher
 
-# Main Menu will be?
+# Any Info about this game?
 
-Yes, i plan this
+1 year ago i just randomly started this game :/ thats it and after 1 year later i came back to it
 
-# Bugs, Lags
+# Where do i report bugs and other stuff?
 
-Type into issues tab :)
+In The Issues Tab!
 
-# Why Game is trash?
+# Why the Game was trash before?
 
-because its not usable but in Unity I will make a 3D Project I Will model garage, items, doors, walls, floors, roofs And other
+because it was made in GDevelop and was not usable, cuz me 1 year ago was dumm dummy and didnt knew about Unreal Engine Existence.... and i had absolutly 0% skills on making games! :(
 
-# You Know C#?
+# You Know C# or C++?
 
-For Now No, later maybe
+NO ;-;
 
-# You know how to export Model from blender?
+# Will you use Blender or any megascans? (or your scanned things)
 
-50%
+OF course dude
 
-# You know how to apply textures
+# How good are you at Unreal Engine?
 
-No, cuz its hard
+Lets step off personal questions. (Medium level)
 
 # Events
 
-Hmmmmm Idk maybe i will make a server but publish to steam i will never cuz i need to pay a fee for steamworks account So no steam!
+Idk, maybe i can make multiplayer and make Events there.
 
 # Where will you upload this game??
 
-In Github (here), itch.io Idk maybe somewhere too
+In Github (here), itch.io Idk maybe somewhere too, but not on steam cuz it needs 100$ (EUR) fee to publish the game.....
 
-# Settings Menu will be?
+# How long it took for you to make this game?
 
-Needed! OF COURSE
+I didnt start developing it yet... i just said that am just developing it...
 
-# More To say?
+# More Questions
 
-No, Enjoy Playing!!!!
+Type them in Issues Tab! i will be happy to read them and reply!
+
+# Ok Bye!
+
+Bye bye! Enjoy Playing!
